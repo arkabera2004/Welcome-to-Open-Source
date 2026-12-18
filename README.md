@@ -1093,6 +1093,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/arkabera2004">
+                    <img src="https://avatars.githubusercontent.com/u/146119576?v=4" width="100px;"
+                        alt="Arka Bera" />
+                    <br />
+                    <sub>
+                        <b>Arka Bera</b>
+                    </sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/DVADASTMAN">
                     <img src="https://avatars.githubusercontent.com/u/158759818?v=4" width="100px;"
                         alt="M Naveen" />
